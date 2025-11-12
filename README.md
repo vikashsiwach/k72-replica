@@ -1,16 +1,47 @@
-# React + Vite
+# K72 Replica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern web application built with [React](https://react.dev/) and [Vite](https://vitejs.dev/) aiming to replicate the user experience and features of the K72 interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🚀 **Fast Development**: Instant reload and lightning-fast Hot Module Replacement (HMR) powered by Vite.
+- ⚛️ **Modern React**: Developed using the latest React best practices.
+- 📦 **Optimized Bundling**: Production-ready builds with Vite's optimized packaging.
+- 🎨 **Custom Styles**: Easily customizable styling using CSS/SASS/other preprocessors.
+- 🧩 **Component Driven**: Codebase structured for reusable, maintainable components.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Installation
 
-## Expanding the ESLint configuration
+Clone the repository and install dependencies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/vikashsiwach/k72-replica.git
+cd k72-replica
+npm install
+```
+
+### Running the App
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) to view the app in your browser.
+
+## Project Structure
+
+```
+src/
+├── assets/      # Images and static assets
+├── components/  # Reusable UI components
+├── pages/       # Application pages/views
+├── App.jsx      # Main React component
+└── main.jsx     # Application entry point
+```
+
+
+**Built with ❤️ by [Vikash Siwach](https://github.com/vikashsiwach)**
